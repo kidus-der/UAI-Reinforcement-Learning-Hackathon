@@ -1,0 +1,9 @@
+[project]
+name = "uai-reinforcement-hackathon"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "sai-rl[torch]>=0.1.37",
+]
